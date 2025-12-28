@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulador de Impacto KPIs - Power BI Integral</title>
+    <style>
+      :root {
+        --primary: #0078d4;
+        --bg: #f3f2f1;
+        --card: #ffffff;
+        --text: #323130;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+      }
+      .container {
+        background: var(--card);
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        width: 100%;
+      }
+      h1 {
+        color: var(--primary);
+        font-size: 24px;
+        margin-bottom: 20px;
+      }
+      .control-group {
+        margin-bottom: 20px;
+      }
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+      input[type="range"] {
+        width: 100%;
+        cursor: pointer;
+      }
+      .display-box {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-top: 30px;
+      }
+      .kpi-card {
+        background: #faf9f8;
+        padding: 15px;
+        border-left: 5px solid var(--primary);
+        border-radius: 4px;
+      }
+      .kpi-value {
+        font-size: 28px;
+        font-weight: bold;
+        color: var(--primary);
+      }
+      .kpi-label {
+        font-size: 14px;
+        color: #605e5c;
+      }
+      .info-panel {
+        margin-top: 20px;
+        font-size: 14px;
+        background: #fff4ce;
+        padding: 10px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Simulador de Impacto de KPIs</h1>
+      <p>
+        Ajusta los valores para ver cómo impactan los indicadores que
+        calcularemos en el Módulo 3.
+      </p>
+
+      <div class="control-group">
+        <label id="lbl-employees">Total Empleados: 500</label>
+        <input
+          type="range"
+          id="inp-employees"
+          min="100"
+          max="2000"
+          value="500"
+          oninput="update()"
+        />
+      </div>
+
+      <div class="control-group">
+        <label id="lbl-resignations">Retiros Mensuales: 10</label>
+        <input
+          type="range"
+          id="inp-resignations"
+          min="0"
+          max="100"
+          value="10"
+          oninput="update()"
+        />
+      </div>
+
+      <div class="control-group">
+        <label id="lbl-sickdays">Días Incapacidad: 150</label>
+        <input
+          type="range"
+          id="inp-sickdays"
+          min="0"
+          max="1000"
+          value="150"
+          oninput="update()"
+        />
+      </div>
+
+      <div class="display-box">
+        <div class="kpi-card">
+          <div class="kpi-value" id="val-turnover">2.0%</div>
+          <div class="kpi-label">Tasa de Rotación</div>
+        </div>
+        <div class="kpi-card" style="border-left-color: #d83b01">
+          <div class="kpi-value" id="val-absent">1.5%</div>
+          <div class="kpi-label">Índice Ausentismo</div>
+        </div>
+      </div>
+
+      <div class="info-panel">
+        <strong>Análisis Proactivo:</strong>
+        <span id="analysis"
+          >Actualmente tus indicadores están en un rango saludable para una
+          empresa de este tamaño.</span
+        >
+      </div>
+    </div>
+
+    <script>
+      function update() {
+        const emp = parseInt(document.getElementById("inp-employees").value);
+        const res = parseInt(document.getElementById("inp-resignations").value);
+        const sick = parseInt(document.getElementById("inp-sickdays").value);
+
+        document.getElementById(
+          "lbl-employees"
+        ).innerText = `Total Empleados: ${emp}`;
+        document.getElementById(
+          "lbl-resignations"
+        ).innerText = `Retiros Mensuales: ${res}`;
+        document.getElementById(
+          "lbl-sickdays"
+        ).innerText = `Días Incapacidad: ${sick}`;
+
+        const turnover = (res / emp) * 100;
+        const absent = (sick / (emp * 20)) * 100; // Asumiendo 20 días laborales al mes
+
+        document.getElementById("val-turnover").innerText =
+          turnover.toFixed(1) + "%";
+        document.getElementById("val-absent").innerText =
+          absent.toFixed(1) + "%";
+
+        let analysis = "Tus indicadores están controlados.";
+        if (turnover > 5)
+          analysis =
+            "¡Alerta! La rotación es muy alta (mayor al 5%). Revisa el clima laboral.";
+        if (absent > 3)
+          analysis =
+            "¡Atención! El ausentismo supera el 3%. Evalúa los riesgos en SST.";
+        if (turnover > 5 && absent > 3)
+          analysis =
+            "Situación crítica: Alta rotación y alto ausentismo. Impacto financiero severo.";
+
+        document.getElementById("analysis").innerText = analysis;
+      }
+    </script>
+  </body>
+</html>
