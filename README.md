@@ -19,6 +19,7 @@ El curso transforma la gestión de datos administrativos tradicionales (Excel/ER
 
 ## 📂 Estructura del Proyecto
 
+- **[INDICE.md](./INDICE.md)**: Acceso rápido a todas las lecciones y temas del curso.
 - `modulos/`: Contiene las lecciones divididas por temas atómicos (4 archivos por tema: Contenido, Ejercicios, Guion, Evaluación).
 - `media/`: Diagramas de arquitectura y el simulador interactivo de KPIs.
 - `plan_curricular.md`: Documento maestro de la arquitectura del curso.
@@ -27,9 +28,10 @@ El curso transforma la gestión de datos administrativos tradicionales (Excel/ER
 
 ## 🚀 Guía Rápida de Inicio
 
-1. Comienza con el **[Módulo 0 (Glosario)](./modulos/modulo_0/tema_1_glosario.md)** para nivelar conceptos.
-2. Sigue el **[Cronograma](./cronograma.md)** recomendado de 8 semanas.
-3. Practica con el **[Simulador de KPIs](./media/simulador_kpis.html)** para entender el impacto financiero de tus datos.
+1. Comienza consultando el **[ÍNDICE Completo](./INDICE.md)**.
+2. Nivele sus conocimientos con el **[Módulo 0](./modulos/modulo_0/tema_1_glosario.md)**.
+3. Sigue el **[Cronograma](./cronograma.md)** recomendado de 8 semanas.
+4. Practica con el **[Simulador de KPIs](./media/simulador_kpis.html)** para entender el impacto financiero de tus datos.
 
 ---
 
