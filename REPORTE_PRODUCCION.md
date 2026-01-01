@@ -11,11 +11,11 @@
 
 ## ARTIFACTS GENERADOS (Rutas Clave)
 
-1. [plan_curricular.md](file:///e:/MyRepos/education/teach-laoz-courses-generator/cursos/teach-laoz-curso-power-bi-integral/plan_curricular.md)
-2. [CURSO_COMPLETO.md](file:///e:/MyRepos/education/teach-laoz-courses-generator/cursos/teach-laoz-curso-power-bi-integral/CURSO_COMPLETO.md)
-3. [modulo_0/glosario](file:///e:/MyRepos/education/teach-laoz-courses-generator/cursos/teach-laoz-curso-power-bi-integral/modulos/modulo_0/tema_1_glosario.md)
-4. [simulador_kpis.html](file:///e:/MyRepos/education/teach-laoz-courses-generator/cursos/teach-laoz-curso-power-bi-integral/media/simulador_kpis.html)
-5. [REFERENCIAS.md](file:///e:/MyRepos/education/teach-laoz-courses-generator/cursos/teach-laoz-curso-power-bi-integral/REFERENCIAS.md)
+1. [plan_curricular.md](./plan_curricular.md)
+2. [CURSO_COMPLETO.md](./CURSO_COMPLETO.md)
+3. [modulo_0/glosario](./modulos/modulo_0/tema_1_glosario.md)
+4. [simulador_kpis.html](./media/simulador_kpis.html)
+5. [REFERENCIAS.md](./REFERENCIAS.md)
 
 ## RESUMEN EJECUTIVO
 

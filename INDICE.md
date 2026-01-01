@@ -1,3 +1,11 @@
+---
+title: "Power BI Integral para Talento Humano, SST, HSCQ y Contabilidad"
+summary: "Aprende a transformar datos administrativos en decisiones estratégicas usando Power BI y DAX especializado."
+category: "Data & BI"
+level: "Básico"
+author: "Teacher LAOZ"
+---
+
 # ÍNDICE DEL CURSO: Power BI para Talento Humano, SST, HSCQ y Contabilidad
 
 Este índice te permite navegar rápidamente por todo el material del curso. Cada subtema incluye contenido teórico, ejercicios prácticos, guiones y evaluaciones.
