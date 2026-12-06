@@ -2,6 +2,8 @@
 title: "Power BI Integral para Talento Humano, SST, HSCQ y Contabilidad"
 summary: "Aprende a transformar datos administrativos en decisiones estratégicas usando Power BI y DAX especializado."
 category: "Data & BI"
+categories: ["Datos & Analítica", "Tecnología & Software", "Salud & Bienestar", "Finanzas & Economía"]
+tags: ["power bi", "dax", "análisis de datos", "talento humano", "seguridad y salud en el trabajo", "contabilidad"]
 level: "Básico"
 author: "Teacher LAOZ"
 ---
